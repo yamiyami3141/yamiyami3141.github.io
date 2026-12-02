@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#13294B" />
+      <stop offset="100%" stop-color="#071324" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="ruby" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDA4AF" />
+      <stop offset="45%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#881337" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <path d="M128 118 L384 374 M384 118 L128 374" stroke="#CBD5E1" stroke-width="24" stroke-linecap="round" />
+  <path d="M256 84 L388 140 V252 C388 338 328 398 256 430 C184 398 124 338 124 252 V140 L256 84 Z" fill="#1E3A5F" stroke="url(#gold)" stroke-width="18" stroke-linejoin="round" />
+  <path d="M196 132 L216 96 L256 122 L296 96 L316 132 H196 Z" fill="url(#gold)" />
+  <polygon points="256,178 278,230 334,234 290,270 304,324 256,294 208,324 222,270 178,234 234,230" fill="url(#ruby)" stroke="#FDE68A" stroke-width="6" stroke-linejoin="round" />
+</svg>
