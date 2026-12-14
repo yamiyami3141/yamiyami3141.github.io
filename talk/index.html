@@ -2,28 +2,32 @@
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="サーバーに履歴を残さない完全秘匿チャット＆通話アプリ" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="小鳥Lab 研究所" />
+    <meta property="og:description" content="サーバーに履歴を残さない完全秘匿チャット＆通話アプリ" />
     <meta name="theme-color" content="#f8f7f4" />
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <link rel="manifest" href="./manifest.json" />
-    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="./icon.svg" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8f7f4" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c1917" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="小鳥Lab" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
     <title>小鳥Lab 研究所</title>
-    <script type="module" crossorigin src="./assets/index-Bm6bIEan.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bk1krs62.css">
-  </head>
+    <script type="module" crossorigin src="./assets/index-C_IDx2Vy.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-react-K0fH_qHe.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-peer-B-qH1qfs.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-firebase-CH4jQSkK.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-ui-BmlPQ6Nx.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-5vVLwdds.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
-    <script>
-      if ('serviceWorker' in navigator) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('./sw.js').catch(err => {
-            console.log('SW registration failed: ', err);
-          });
-        });
-      }
-    </script>
   </body>
 </html>
-
